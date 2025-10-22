@@ -24,7 +24,7 @@ jobs:
     needs: [build_and_deploy]
     with:
       TERMINUS_SITE: ${{ vars.TERMINUS_SITE }}
-      TERMINUS_ENV: ${{ needs.build_and_deploy.outputs.terminus_env }}
+      TERMINUS_ENV: ${{ needs.build_and_deploy.outputs.terminus_env }}-e2e
       OP_VAULT: ${{ vars.OP_VAULT }}
       CYPRESS_PROJECT_ID: ${{ vars.CYPRESS_PROJECT_ID }}
     secrets:
