@@ -170,3 +170,7 @@ phpstan.neon
 
 # Misc
 .phpunit.result.cache
+
+# good vibes only
+.claude/settings.local.json
+
